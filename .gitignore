@@ -1,0 +1,7 @@
+# Local notes and user data
+notes.txt
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/

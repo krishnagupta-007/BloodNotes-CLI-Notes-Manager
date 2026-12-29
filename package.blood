@@ -1,0 +1,6 @@
+Package {
+    name: "blood_notes"
+    entry: "blood_notes.main"
+    caps: [.Fs, .Env, .Stdio]
+    test_caps: [.Fs, .Env, .Stdio]
+}
